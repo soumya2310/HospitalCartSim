@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>12</LangVersion>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>HospitalCartSim</AssemblyName>
+    <RootNamespace>HospitalCart.Infrastructure</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Core/HospitalCart.Core.csproj" />
+    <ProjectReference Include="../Navigation/HospitalCart.Navigation.csproj" />
+    <ProjectReference Include="../Analysis/HospitalCart.Analysis.csproj" />
+    <ProjectReference Include="../IoT/HospitalCart.IoT.csproj" />
+  </ItemGroup>
+</Project>
